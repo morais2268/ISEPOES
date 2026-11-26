@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Estado da Arte do StudyHub ISEP, plataforma de partilha de recursos de estudo do ISEP.">
   <title>StudyHub ISEP – Ferramenta AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,16 +36,18 @@
         <p class="eyebrow">Instituto Superior de Engenharia do Porto</p>
         <h1>StudyHub ISEP</h1>
         <h2>Estudo Inteligente com AI</h2>
-        <p class="hero-sub">Licenciatura em Engenharia Informática – LAPR1</p>
-        <p class="hero-sub"><strong>Turma 1DA</strong> · Professora Sandra Luna</p>
-        <a href="#necessidade" class="btn">Ler relatório</a>
+        <div class="hero-meta">
+          <p class="hero-sub">Licenciatura em Engenharia Informática – LAPR1</p>
+          <p class="hero-sub"><strong>Turma 1DA</strong> · Professora Sandra Luna</p>
+          <a href="#necessidade" class="btn">Ler relatório</a>
+        </div>
       </div>
     </section>
 
     <!-- Índice -->
-    <section id="indice">
+    <nav class="indice" aria-label="Índice">
       <div class="container">
-        <h2 class="section-title">Índice</h2>
+        <h2>Índice</h2>
         <ol class="toc">
           <li><a href="#necessidade">Análise da Necessidade do Problema</a></li>
           <li><a href="#comparacao">Comparação AI</a></li>
@@ -52,194 +57,223 @@
           <li><a href="#bibliografia">Bibliografia</a></li>
         </ol>
       </div>
-    </section>
+    </nav>
 
     <!-- 1. Necessidade -->
-    <section class="alt" id="necessidade">
-      <div class="container">
-        <h2 class="section-title"><span class="num">01</span> Análise da Necessidade do Problema</h2>
-        <p>
-          No contexto do ensino superior, a dispersão de recursos pedagógicos (apontamentos, resoluções e
-          exames) constitui uma barreira à eficiência do estudo autónomo. A dependência de repositórios
-          informais e desestruturados resulta na duplicação de esforços e na perda de conteúdos
-          fundamentais.
-        </p>
-        <p class="callout">
-          Torna-se assim imperativa a criação de um sistema centralizado e colaborativo que otimize a
-          partilha de conhecimento na comunidade académica do ISEP.
-        </p>
+    <section class="sec" id="necessidade">
+      <div class="container sec-grid">
+        <div class="sec-head">
+          <span class="num">01</span>
+          <h2>Análise da Necessidade do Problema</h2>
+        </div>
+        <div class="sec-body">
+          <p>
+            No contexto do ensino superior, a dispersão de recursos pedagógicos (apontamentos, resoluções e
+            exames) constitui uma barreira à eficiência do estudo autónomo. A dependência de repositórios
+            informais e desestruturados resulta na duplicação de esforços e na perda de conteúdos
+            fundamentais.
+          </p>
+          <p class="callout">
+            Torna-se assim imperativa a criação de um sistema centralizado e colaborativo que otimize a
+            partilha de conhecimento na comunidade académica do ISEP.
+          </p>
+        </div>
       </div>
     </section>
 
     <!-- 2. Comparação -->
-    <section id="comparacao">
-      <div class="container">
-        <h2 class="section-title"><span class="num">02</span> Comparação AI</h2>
-        <p>
-          Com o intuito de fundamentar a pertinência da solução proposta (StudyHub ISEP), procedeu-se ao
-          estudo e à análise comparativa de ferramentas semelhantes existentes no meio académico,
-          avaliando os respetivos pontos fortes e limitações.
-        </p>
-
-        <div class="cards two">
-          <article class="card">
-            <h3>1. Studocu</h3>
-            <p>
-              Uma plataforma onde estudantes de várias instituições partilham documentos e apontamentos.
-            </p>
-            <blockquote>
-              “Com base em apontamentos reais de alunos do teu curso. Encontra o que precisas e cria
-              exercícios à medida para tirares nota máxima no próximo exame.”
-              <cite>– Studocu, página principal</cite>
-            </blockquote>
-            <h4 class="pos">Pontos fortes</h4>
-            <p>Grande quantidade de documentação credível e facilidade de pesquisa por unidade curricular.</p>
-            <h4 class="neg">Limitações</h4>
-            <p>Utilização condicionada por subscrições pagas (<em>paywall</em>) e ausência de adaptação aos planos curriculares específicos do ISEP.</p>
-          </article>
-
-          <article class="card">
-            <h3>2. Notion</h3>
-            <p>
-              Uma ferramenta de organização pessoal e colaborativa utilizada por estudantes para estruturar
-              cadernos de notas e bases de dados de estudo.
-            </p>
-            <h4 class="pos">Pontos fortes</h4>
-            <p>Elevada flexibilidade visual e excelente capacidade de organização individual.</p>
-            <h4 class="neg">Limitações</h4>
-            <p>Ausência de uma comunidade centralizada por curso, exigência de configuração manual por parte de cada utilizador e falta de validação de conteúdos por pares.</p>
-          </article>
+    <section class="sec alt" id="comparacao">
+      <div class="container sec-grid">
+        <div class="sec-head">
+          <span class="num">02</span>
+          <h2>Comparação AI</h2>
         </div>
+        <div class="sec-body">
+          <p>
+            Com o intuito de fundamentar a pertinência da solução proposta (StudyHub ISEP), procedeu-se ao
+            estudo e à análise comparativa de ferramentas semelhantes existentes no meio académico,
+            avaliando os respetivos pontos fortes e limitações.
+          </p>
 
-        <h3 class="subtitle">Comparação resumida</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Critério</th>
-                <th>Studocu</th>
-                <th>Notion</th>
-                <th>StudyHub ISEP</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>Gratuito</td><td>Não (paywall)</td><td>—</td><td>Sim</td></tr>
-              <tr><td>Adaptado aos planos do ISEP</td><td>Não</td><td>Não</td><td>Sim</td></tr>
-              <tr><td>Comunidade centralizada por curso</td><td>Parcial</td><td>Não</td><td>Sim</td></tr>
-              <tr><td>Validação de conteúdos por pares</td><td>—</td><td>Não</td><td>Sim (votações)</td></tr>
-              <tr><td>Configuração manual necessária</td><td>Não</td><td>Sim</td><td>Não</td></tr>
-            </tbody>
-          </table>
+          <div class="tools">
+            <article class="tool">
+              <h3>1. Studocu</h3>
+              <p>
+                Uma plataforma onde estudantes de várias instituições partilham documentos e apontamentos.
+              </p>
+              <blockquote>
+                “Com base em apontamentos reais de alunos do teu curso. Encontra o que precisas e cria
+                exercícios à medida para tirares nota máxima no próximo exame.”
+                <cite>– Studocu, página principal</cite>
+              </blockquote>
+              <h4 class="pos">Pontos fortes</h4>
+              <p>Grande quantidade de documentação credível e facilidade de pesquisa por unidade curricular.</p>
+              <h4 class="neg">Limitações</h4>
+              <p>Utilização condicionada por subscrições pagas (<em>paywall</em>) e ausência de adaptação aos planos curriculares específicos do ISEP.</p>
+            </article>
+
+            <article class="tool">
+              <h3>2. Notion</h3>
+              <p>
+                Uma ferramenta de organização pessoal e colaborativa utilizada por estudantes para estruturar
+                cadernos de notas e bases de dados de estudo.
+              </p>
+              <h4 class="pos">Pontos fortes</h4>
+              <p>Elevada flexibilidade visual e excelente capacidade de organização individual.</p>
+              <h4 class="neg">Limitações</h4>
+              <p>Ausência de uma comunidade centralizada por curso, exigência de configuração manual por parte de cada utilizador e falta de validação de conteúdos por pares.</p>
+            </article>
+          </div>
+
+          <h3 class="subtitle">Comparação resumida</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Critério</th>
+                  <th>Studocu</th>
+                  <th>Notion</th>
+                  <th>StudyHub ISEP</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Gratuito</td><td class="no">Não (paywall)</td><td class="na">—</td><td>Sim</td></tr>
+                <tr><td>Adaptado aos planos do ISEP</td><td class="no">Não</td><td class="no">Não</td><td>Sim</td></tr>
+                <tr><td>Comunidade centralizada por curso</td><td>Parcial</td><td class="no">Não</td><td>Sim</td></tr>
+                <tr><td>Validação de conteúdos por pares</td><td class="na">—</td><td class="no">Não</td><td>Sim (votações)</td></tr>
+                <tr><td>Configuração manual necessária</td><td>Não</td><td>Sim</td><td>Não</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">Os campos assinalados com “—” não constam do relatório.</p>
         </div>
-        <p class="note">Os campos assinalados com “—” não constam do relatório.</p>
       </div>
     </section>
 
     <!-- 3. Solução -->
-    <section class="alt" id="solucao">
-      <div class="container">
-        <h2 class="section-title"><span class="num">03</span> Solução Proposta</h2>
-        <p>
-          A nossa resposta a este problema é o <strong>“StudyHub ISEP”</strong>, uma plataforma web feita à
-          medida para gerir, organizar e partilhar recursos de estudo dentro da nossa comunidade académica.
-        </p>
+    <section class="sec" id="solucao">
+      <div class="container sec-grid">
+        <div class="sec-head">
+          <span class="num">03</span>
+          <h2>Solução Proposta</h2>
+        </div>
+        <div class="sec-body">
+          <p>
+            A nossa resposta a este problema é o <strong>“StudyHub ISEP”</strong>, uma plataforma web feita à
+            medida para gerir, organizar e partilhar recursos de estudo dentro da nossa comunidade académica.
+          </p>
 
-        <div class="cards two">
-          <article class="card">
-            <h3>Objetivos</h3>
-            <ul class="check-list">
-              <li>Juntar todos os materiais num único sítio, arrumados por curso, cadeira, ano e unidade curricular;</li>
-              <li>Criar um sistema de votações e comentários para que os melhores apontamentos subam e se destaquem;</li>
-              <li>Garantir que a plataforma é totalmente gratuita para todos os alunos que tenham o e-mail do ISEP.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Funcionalidades da plataforma</h3>
-            <ul class="arrow-list">
-              <li><strong>Filtragem rápida</strong> para encontrar exames, resumos ou qualquer tipo de material;</li>
-              <li><strong>Avaliação por colegas</strong>, de modo a que certos documentos ganhem destaque, predominando os melhores;</li>
-              <li><strong>Biblioteca pessoal</strong>, de maneira a que os estudantes se organizem.</li>
-            </ul>
-          </article>
+          <div class="cols">
+            <div>
+              <h3>Objetivos</h3>
+              <ul class="rows">
+                <li>Juntar todos os materiais num único sítio, arrumados por curso, cadeira, ano e unidade curricular;</li>
+                <li>Criar um sistema de votações e comentários para que os melhores apontamentos subam e se destaquem;</li>
+                <li>Garantir que a plataforma é totalmente gratuita para todos os alunos que tenham o e-mail do ISEP.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Funcionalidades da plataforma</h3>
+              <ul class="rows">
+                <li><strong>Filtragem rápida</strong> para encontrar exames, resumos ou qualquer tipo de material;</li>
+                <li><strong>Avaliação por colegas</strong>, de modo a que certos documentos ganhem destaque, predominando os melhores;</li>
+                <li><strong>Biblioteca pessoal</strong>, de maneira a que os estudantes se organizem.</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- 4. Projeto inovador -->
-    <section id="inovacao">
-      <div class="container">
-        <h2 class="section-title"><span class="num">04</span> Projeto Inovador</h2>
-        <p>
-          O StudyHub ISEP prioriza resolver os defeitos das ferramentas que já existem. Ao contrário do
-          Studocu (onde se paga) ou de outras alternativas que exigem configuração manual, oferecemos uma
-          plataforma gratuita, focada na nossa escola e validada pelos próprios alunos.
-        </p>
+    <section class="sec alt" id="inovacao">
+      <div class="container sec-grid">
+        <div class="sec-head">
+          <span class="num">04</span>
+          <h2>Projeto Inovador</h2>
+        </div>
+        <div class="sec-body">
+          <p>
+            O StudyHub ISEP prioriza resolver os defeitos das ferramentas que já existem. Ao contrário do
+            Studocu (onde se paga) ou de outras alternativas que exigem configuração manual, oferecemos uma
+            plataforma gratuita, focada na nossa escola e validada pelos próprios alunos.
+          </p>
 
-        <h3 class="subtitle">Três pontos de diferença</h3>
-        <div class="cards three">
-          <article class="card highlight">
-            <span class="tag">01</span>
-            <h3>Foco no ISEP</h3>
-            <p>Tudo está organizado exatamente de acordo com os nossos planos de estudos e cadeiras.</p>
-          </article>
-          <article class="card highlight">
-            <span class="tag">02</span>
-            <h3>Qualidade garantida pela turma</h3>
-            <p>Os ficheiros mais úteis aparecem em primeiro lugar graças às avaliações dos colegas.</p>
-          </article>
-          <article class="card highlight">
-            <span class="tag">03</span>
-            <h3>Acesso livre</h3>
-            <p>100% gratuito para os estudantes, sem barreiras a dificultar o estudo.</p>
-          </article>
+          <h3 class="subtitle">Três pontos de diferença</h3>
+          <div class="diffs">
+            <article class="diff">
+              <span class="tag">1</span>
+              <h3>Foco no ISEP</h3>
+              <p>Tudo está organizado exatamente de acordo com os nossos planos de estudos e cadeiras.</p>
+            </article>
+            <article class="diff">
+              <span class="tag">2</span>
+              <h3>Qualidade garantida pela turma</h3>
+              <p>Os ficheiros mais úteis aparecem em primeiro lugar graças às avaliações dos colegas.</p>
+            </article>
+            <article class="diff">
+              <span class="tag">3</span>
+              <h3>Acesso livre</h3>
+              <p>100% gratuito para os estudantes, sem barreiras a dificultar o estudo.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- 5. Conclusão -->
-    <section class="alt" id="conclusao">
-      <div class="container">
-        <h2 class="section-title"><span class="num">05</span> Conclusão</h2>
-        <p>
-          Em suma, o StudyHub ISEP afirma-se como uma resposta essencial aos desafios de dispersão e
-          desorganização de recursos académicos enfrentados pelos estudantes.
-        </p>
-        <p>
-          Ao centralizar, estruturar e validar os materiais de estudo por unidade curricular com o
-          feedback direto da comunidade, a plataforma supera as limitações de soluções genéricas ou pagas
-          existentes.
-        </p>
-        <p>
-          Desta forma, o projeto garante um acesso livre, intuitivo e totalmente adaptado à realidade
-          académica da instituição, promovendo a partilha eficiente do conhecimento e otimizando o estudo
-          autónomo.
-        </p>
+    <section class="sec dark" id="conclusao">
+      <div class="container sec-grid">
+        <div class="sec-head">
+          <span class="num">05</span>
+          <h2>Conclusão</h2>
+        </div>
+        <div class="sec-body">
+          <p>
+            Em suma, o StudyHub ISEP afirma-se como uma resposta essencial aos desafios de dispersão e
+            desorganização de recursos académicos enfrentados pelos estudantes.
+          </p>
+          <p>
+            Ao centralizar, estruturar e validar os materiais de estudo por unidade curricular com o
+            feedback direto da comunidade, a plataforma supera as limitações de soluções genéricas ou pagas
+            existentes.
+          </p>
+          <p>
+            Desta forma, o projeto garante um acesso livre, intuitivo e totalmente adaptado à realidade
+            académica da instituição, promovendo a partilha eficiente do conhecimento e otimizando o estudo
+            autónomo.
+          </p>
+        </div>
       </div>
     </section>
 
     <!-- 6. Bibliografia -->
-    <section id="bibliografia">
-      <div class="container">
-        <h2 class="section-title"><span class="num">06</span> Bibliografia</h2>
-        <ul class="biblio">
-          <li><a href="https://projetomestrado.com/estado-daarte-o-que-e-como-fazer-e-exemplospraticos/" target="_blank" rel="noopener">Projeto Mestrado – Estado da Arte: o que é, como fazer e exemplos práticos</a></li>
-          <li><a href="https://www.studocu.com/pt" target="_blank" rel="noopener">Studocu</a></li>
-          <li><a href="https://www.notion.com/" target="_blank" rel="noopener">Notion</a></li>
-          <li>Tanto o Studocu como o Notion utilizam ferramentas de AI, usadas exclusivamente como apoio à organização de conteúdo.</li>
-        </ul>
+    <section class="sec" id="bibliografia">
+      <div class="container sec-grid">
+        <div class="sec-head">
+          <span class="num">06</span>
+          <h2>Bibliografia</h2>
+        </div>
+        <div class="sec-body">
+          <ul class="biblio">
+            <li><a href="https://projetomestrado.com/estado-daarte-o-que-e-como-fazer-e-exemplospraticos/" target="_blank" rel="noopener">Projeto Mestrado – Estado da Arte: o que é, como fazer e exemplos práticos</a></li>
+            <li><a href="https://www.studocu.com/pt" target="_blank" rel="noopener">Studocu</a></li>
+            <li><a href="https://www.notion.com/" target="_blank" rel="noopener">Notion</a></li>
+            <li>Tanto o Studocu como o Notion utilizam ferramentas de AI, usadas exclusivamente como apoio à organização de conteúdo.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- Equipa -->
-    <section class="alt" id="equipa">
+    <section class="sec alt" id="equipa">
       <div class="container">
-        <h2 class="section-title">Equipa</h2>
-        <div class="cards four">
-          <article class="card team"><span class="avatar">TO</span><h3>Telmo Oliveira</h3><p>#1260985</p></article>
-          <article class="card team"><span class="avatar">SS</span><h3>Santiago Sequeira</h3><p>#1261490</p></article>
-          <article class="card team"><span class="avatar">DM</span><h3>Diogo Morais</h3><p>#1260870</p></article>
-          <article class="card team"><span class="avatar">JR</span><h3>João Rebelo</h3><p>#1261278</p></article>
+        <h2 class="team-title">Equipa</h2>
+        <div class="team-list">
+          <div class="member"><span class="avatar">TO</span><div><h3>Telmo Oliveira</h3><p>#1260985</p></div></div>
+          <div class="member"><span class="avatar">SS</span><div><h3>Santiago Sequeira</h3><p>#1261490</p></div></div>
+          <div class="member"><span class="avatar">DM</span><div><h3>Diogo Morais</h3><p>#1260870</p></div></div>
+          <div class="member"><span class="avatar">JR</span><div><h3>João Rebelo</h3><p>#1261278</p></div></div>
         </div>
       </div>
     </section>
@@ -252,6 +286,27 @@
       <p>Professora Sandra Luna</p>
     </div>
   </footer>
+
+  <script>
+    // Destaca no menu a secção que está a ser lida
+    (function () {
+      var links = document.querySelectorAll('.nav-links a');
+      var map = {};
+      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && map[e.target.id]) {
+            links.forEach(function (a) { a.classList.remove('active'); });
+            map[e.target.id].classList.add('active');
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      Object.keys(map).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) io.observe(el);
+      });
+    })();
+  </script>
 
 </body>
 </html>
